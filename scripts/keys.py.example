@@ -1,0 +1,11 @@
+# Copy this file to `keys.py` and fill in your own credentials.
+# `keys.py` is git-ignored and must NEVER be committed.
+
+# Picovoice — wake-word ("Jarvis") detection
+# Get a free key at https://console.picovoice.ai/
+PICOVOICE_ACCESS_KEY = "YOUR_PICOVOICE_ACCESS_KEY_HERE"
+
+# Google Cloud — Vertex AI Gemini + Cloud Text-to-Speech
+# Auth is handled via `gcloud auth application-default login`
+GCP_PROJECT_ID = "your-gcp-project-id"
+GCP_LOCATION = "us-central1"

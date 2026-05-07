@@ -1,0 +1,27 @@
+# Secrets — never commit
+scripts/keys.py
+keys.py
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Runtime audio artifacts
+scripts/response.mp3
+scripts/temp_input.wav
+*.mp3
+*.wav
+
+# Node (kept in case GUI work returns)
+node_modules/
+.pio/
